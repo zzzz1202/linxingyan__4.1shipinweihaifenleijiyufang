@@ -1,0 +1,16 @@
+{
+  "name": "【打样】4.1食品危害分类及预防",
+  "description": "",
+  "version": "1.1.8",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/1a9915c1/cKQ1Qn7bgRoTeLBzhkqi6.gif"
+}
